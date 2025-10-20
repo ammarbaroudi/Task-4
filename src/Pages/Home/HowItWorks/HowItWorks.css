@@ -1,0 +1,60 @@
+.howItworksSec{
+padding: 90px 60px 0;
+
+}
+.how-steps{
+        display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+
+}
+
+.howItworksSec .howContainer .work-step{
+
+    cursor: pointer;
+    padding: 40px 40px 80px ;
+    transition: background .3;
+
+}
+.howItworksSec .howContainer .work-step.active{
+    background-color: rgba(2, 85, 149, 1);
+    border-radius: 15px;
+color: rgba(255, 255, 255, 1);
+}
+.howItworksSec .howContainer .work-step svg{
+ color:rgba(2, 85, 149, 1);
+}
+.howItworksSec .howContainer .work-step.active svg{
+ color: white;
+}
+.howItworksSec .howContainer .work-step.active p{
+color: rgba(255, 255, 255, 1);
+}
+.howItworksSec .howContainer .work-step h3{
+margin: 20px 0 10px;
+ 
+}
+.howItworksSec .howContainer .work-step p{
+font-weight: 400;
+font-size: 18px;
+line-height: 24px;
+color: rgba(34, 34, 34, 0.5);
+}
+
+
+@media (max-width:776px) {
+    .howItworksSec{
+padding: 90px 20px 0;
+
+}
+.howContainer .work-step {
+    padding: 15px 10px;
+}
+
+.how-steps{
+flex-wrap: wrap;
+
+}
+
+}

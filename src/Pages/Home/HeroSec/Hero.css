@@ -1,0 +1,115 @@
+
+.hero {
+    height: 80vh;
+    padding: 35px 60px 0px;
+    background-color: #EFF8FF;
+
+
+      background-image: url("/assets/images/hero.png");
+        background-repeat: no-repeat;
+        background-position:bottom right;
+}
+
+.hero .title {
+    max-width: 550px;
+    font-size: 60px;
+    font-weight: bold;
+}
+
+.hero .desc {
+    max-width: 450px;
+    margin: 20px 0 50px;
+    color: #22222280;
+    line-height: 26px;
+}
+
+
+
+
+
+
+.card {
+    display: flex;
+    gap: 40px;
+    
+
+    
+    
+}
+
+
+.card .img{
+        
+        width: 60px;
+        height: 60px;
+        border-radius: 50%;
+        background-color: #02559522;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+}
+.card div h2 {
+        
+            font-size: 16px;
+            font-weight: 500;
+            margin-bottom: 10px;
+    }
+.card div p {
+        
+            color: #a8a5a5;
+    }
+
+
+
+
+
+
+
+
+
+.cards {
+    max-width: 1000px;
+    padding: 20px 58px;
+    background-color: #FFFFFFCC;
+    display: flex;
+    gap: 34px;
+    border-radius: 16px;
+}
+
+
+
+@media (max-width: 992px) {
+    .hero {
+        padding: 0;
+        background-color: #EFF8FF;
+
+    }
+    .hero .desc {
+            max-width: 300px;
+            margin: 20px 0 0;
+            font-size: 14px;
+            line-height: 20px;
+        } 
+        
+    .hero .title {
+        margin-top: 10px;
+            max-width: 320px;
+            font-size: 35px;
+        }
+
+    .hero .desc-sec{
+   background-color: #EFF8FF;
+padding-left:20px ;
+}
+
+    .cards {
+        max-width: 100%;
+        flex-direction: column;
+        border-radius: 0;
+    }
+}
+
+
+
+

@@ -1,0 +1,41 @@
+.DreamHouse {
+  margin: 90px 0 0;
+  position: relative;
+  width: 100%;
+  height: 55vh;
+  background-image: url("/assets/images/Kitchen.png");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.45);
+  top: 0;
+  left: 0;
+}
+
+.DreamHouse-content {
+  position: relative;
+  text-align: center;
+  color: #fff;
+  padding: 20px;
+  z-index: 1;
+}
+
+.DreamHouse-content h1 {
+  font-weight: 700;
+  font-size: 60px;
+  margin-bottom: 25px;
+}
+
+.DreamHouse-content p {
+  font-weight: 400;
+  font-size: 24px;
+  color: #e9e9e9;
+}

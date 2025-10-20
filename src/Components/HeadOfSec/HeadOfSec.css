@@ -1,0 +1,32 @@
+.headOfsec{
+    margin-bottom:50px ;
+}
+.headOfsec h2{
+
+font-weight: 700;
+font-size: 40px;
+line-height: 100%;
+
+
+}
+.headOfsec p{
+font-weight: 400;
+font-size: 15px;
+line-height: 26px;
+color: rgba(34, 34, 34, 0.5);
+
+}
+
+@media (max-width:767px) {
+    .headOfsec{
+    margin-bottom:35px ;
+}
+.headOfsec h2{
+font-size: 25px;
+
+}
+.headOfsec p{
+font-size: 12px;
+}
+
+}

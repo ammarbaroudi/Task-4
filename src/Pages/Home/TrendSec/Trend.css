@@ -1,0 +1,54 @@
+.trendingSec{
+
+        margin: 90px 60px 0
+}
+.trendingSec .trend-container{
+        display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 25px;
+}
+.trendingSec .trend-container .trend-card{
+background-color: white;
+padding: 20px;
+
+box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.1);
+border-radius: 8px;
+}
+.trendingSec .trend-card .img img{
+width:100%;
+}
+.trendingSec .trend-card h2{
+font-weight: 600;
+margin-top: 15px;
+font-size: 18px;
+color: rgba(2, 85, 149, 1);
+
+}
+.trendingSec .trend-card h1{
+
+font-weight: 600;
+font-size: 18px;
+
+}
+.trendingSec .trend-card .location{
+display: flex
+;
+    align-items: center;
+    justify-content:flex-start;
+    gap: 10px;
+        margin-top: 70px;
+}
+
+@media (max-width:767px) {
+    .trendingSec{
+
+        margin: 90px 20px 0
+}
+ .trendingSec .trend-container{
+    
+    grid-template-columns: 1fr;
+
+}
+    
+
+}

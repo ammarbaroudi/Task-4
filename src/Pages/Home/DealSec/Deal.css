@@ -1,0 +1,91 @@
+.DealSec {
+  margin: 90px 60px 0;
+}
+.DealSec .Switcher-taps .switcher {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  gap: 70px;
+  margin-bottom: 35px;
+}
+.DealSec .Switcher-taps .switcher li {
+  padding: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 16px;
+}
+.DealSec .Switcher-taps .switcher li.active {
+  color: #025595;
+  border-bottom: 2px solid #025595;
+}
+.DealSec .Switcher-taps .deal-box .deal-img-box {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 30px;
+}
+.DealSec .Switcher-taps .deal-img-box .img {
+  position: relative;
+}
+.DealSec .Switcher-taps .deal-img-box .img .imgDet {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+}
+.DealSec .Switcher-taps .deal-img-box .img .imgDet span {
+  background-color: rgba(34, 34, 34, 0.4);
+  border-radius: 6px;
+  padding: 4px 8px;
+  border: 1px solid white;
+  margin-right: 7px;
+  color: white;
+  font-size: 14px;
+  text-align: center;
+}
+.DealSec .Switcher-taps .deal-img-box .img img {
+    width: 100%;
+    
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+.DealSec .Switcher-taps .deal-img-box .img:hover img {
+  transform: scale(1.05);
+ box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.1);
+}
+
+.gallery-container {
+  position: relative;
+  animation: fadeSlideIn 0.6s ease;
+}
+
+@media (max-width: 767px) {
+  .DealSec {
+    margin: 90px 20px 0;
+  }
+  .DealSec .Switcher-taps .deal-box .deal-img-box {
+    grid-template-columns: 1fr;
+  }
+
+  .DealSec .Switcher-taps .switcher {
+    gap: 5px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+
+
+
+
+
+
+@keyframes fadeSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+
